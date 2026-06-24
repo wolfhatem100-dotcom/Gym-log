@@ -1,0 +1,6 @@
+{
+  "name": "GymLog PPL Tracker",
+  "description": "A comprehensive GymLog Push-Pull-Legs Workout Tracker with a built-in rest timer and progress calendar.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
